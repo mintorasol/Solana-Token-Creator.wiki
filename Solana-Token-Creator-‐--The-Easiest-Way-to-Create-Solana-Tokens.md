@@ -54,4 +54,4 @@ If you’re looking to create a Solana token, Mintora is the simplest and most e
 
 Ready to get started? Visit [] and create your Solana token today!
 
-[solana token creator](https://mintora.io)
+[solana token creator](https://www.mintora.io)
